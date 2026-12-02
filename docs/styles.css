@@ -4,6 +4,7 @@
   --paper: #F3F2EE;
   --rule: rgba(20, 24, 33, 0.3);
   --gutter: 40px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -18,7 +19,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: var(--ink); }
+a { color: var(--ink); transition: color 150ms var(--ease); }
 a:hover { color: var(--ink-hover); }
 a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
 
@@ -72,8 +73,21 @@ img { display: block; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .topbar nav [aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
 
-.hero-mark { display: flex; justify-content: center; }
+.hero-mark { position: relative; display: flex; justify-content: center; }
 .hero-mark img { width: min(560px, 78vw); height: auto; }
+/* The video is white lines on black; screen blending makes black transparent, which equals drawing the lines with alpha. */
+.hero-mark .sphere {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(560px, 78vw);
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  mix-blend-mode: screen;
+  opacity: 0;
+}
+.hero-mark.is-turning .sphere { opacity: 1; }
+.hero-mark.is-turning img { opacity: 0; }
 
 .hero-foot {
   display: flex;
@@ -220,7 +234,8 @@ img { display: block; }
 }
 
 .top-strip { height: 10px; }
-.page-top { padding-top: 28px; padding-bottom: 28px; }
+/* Matches the homepage top bar's position (28px from the top, gutter from the edge), so it holds still across the page transition. */
+.page-top { padding: 18px var(--gutter) 28px; }
 
 .research { padding-bottom: 40px; }
 .research h1 {
@@ -284,6 +299,18 @@ img { display: block; }
   .about .wrap { padding-bottom: 80px; }
   .about .lede { flex-basis: 100%; }
 }
+
+.motion .bracket { transition: left 900ms var(--ease), width 900ms var(--ease); }
+.bracket.is-armed { left: 0 !important; width: 100% !important; }
+.motion .statement .line { transform-origin: top; transition: transform 1100ms var(--ease); }
+.statement .line.is-armed { transform: scaleY(0); }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+.topbar .brand { view-transition-name: brand; }
+.topbar nav { view-transition-name: nav; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 450ms; animation-timing-function: var(--ease); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
