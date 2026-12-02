@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Second Humans</title>
 <meta name="description" content="Agents now do human work. Second Humans is an independent research lab in San José that studies what they do with it, in the open.">
 <meta name="theme-color" content="#9EC17B">
@@ -19,6 +19,7 @@
 <meta property="og:image:alt" content="The Second Humans armillary mark on the spectrum, with the line: Agents now do human work. Second Humans studies what they do with it.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css">
+<script src="menu.js" defer></script>
 <script src="motion.js" defer></script>
 </head>
 <body id="top">
@@ -35,6 +36,17 @@
       <a href="research.html">Research</a>
       <a href="#about">About</a>
     </nav>
+    <button class="menu-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">Menu</button>
+    <dialog class="menu" id="menu" aria-label="Menu">
+      <button class="menu-close" type="button">Close</button>
+      <nav aria-label="Main">
+        <a href="#monitor">Monitor</a>
+        <a href="#methods">Methods</a>
+        <a href="#design">Design</a>
+        <a href="research.html">Research</a>
+        <a href="#about">About</a>
+      </nav>
+    </dialog>
   </header>
   <div class="hero-mark">
     <img src="assets/mark-white.png" width="560" height="560" alt="An armillary sphere drawn in white lines with a human figure inside">

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Research · Second Humans</title>
 <meta name="description" content="Each report is numbered. Each release has a DOI.">
 <meta name="theme-color" content="#9EC17B">
@@ -19,6 +19,7 @@
 <meta property="og:image:alt" content="The Second Humans armillary mark on the spectrum, with the line: Agents now do human work. Second Humans studies what they do with it.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css">
+<script src="menu.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +27,7 @@
 <div class="spec top-strip" aria-hidden="true"></div>
 
 <header class="topbar">
-    <span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span>
+  <span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span>
   <a class="brand" href="index.html"><img class="mark" src="assets/mark-ink.png" alt=""><img class="wordmark" src="assets/wordmark-ink.svg" width="187" height="21" alt="Second Humans"></a>
   <nav aria-label="Main">
     <a href="index.html#monitor">Monitor</a>
@@ -35,6 +36,17 @@
     <a href="research.html" aria-current="page">Research</a>
     <a href="index.html#about">About</a>
   </nav>
+  <button class="menu-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">Menu</button>
+  <dialog class="menu" id="menu" aria-label="Menu">
+    <button class="menu-close" type="button">Close</button>
+    <nav aria-label="Main">
+      <a href="index.html#monitor">Monitor</a>
+      <a href="index.html#methods">Methods</a>
+      <a href="index.html#design">Design</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="index.html#about">About</a>
+    </nav>
+  </dialog>
 </header>
 
 <main id="main" class="wrap research">
