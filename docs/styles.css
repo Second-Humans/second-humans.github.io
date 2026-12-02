@@ -33,6 +33,11 @@ a:focus:not(:focus-visible), button:focus:not(:focus-visible) { outline: none; }
 ::selection { background: #9EC17B; color: var(--ink); }
 
 h1, h2, p { margin: 0; font-weight: 400; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+/* Equal-width digits keep dates and DOIs aligned down a column. */
+table, time, a[href^="https://doi.org/"] { font-variant-numeric: tabular-nums; }
+q, blockquote { hanging-punctuation: first; }
 img { display: block; }
 
 .skip {
@@ -267,14 +272,15 @@ html:has(.menu[open]) { overflow: hidden; }
   gap: 18px;
   font-size: clamp(24px, 2.6vw, 36px);
   line-height: 1.2;
-  letter-spacing: -0.01em;
 }
 .methods .kicker { font-size: 18px; }
 .methods h2 {
   font-size: clamp(80px, 12vw, 180px);
   line-height: 0.9;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.045em;
 }
+/* The ring sits high and wide of the digits, so it needs pulling in further than the tracking alone does. */
+.methods .deg { margin-left: -0.03em; }
 .methods .caption { font-size: 18px; margin-bottom: 24px; }
 .methods .narrow { max-width: 760px; }
 .methods .cite { font-size: 18px; margin-top: 18px; }
@@ -293,7 +299,6 @@ html:has(.menu[open]) { overflow: hidden; }
   max-width: 760px;
   font-size: clamp(26px, 2.8vw, 40px);
   line-height: 1.2;
-  letter-spacing: -0.01em;
 }
 .colophon {
   flex: 0 1 280px;
@@ -413,7 +418,6 @@ html:has(.menu[open]) { overflow: hidden; }
   margin-top: 32px;
   font-size: clamp(24px, 2.6vw, 36px);
   line-height: 1.2;
-  letter-spacing: -0.01em;
 }
 .lost-body .return { margin-top: 36px; font-size: 18px; }
 .lost-body .pin { align-self: stretch; margin-top: 120px; }
@@ -452,12 +456,12 @@ html:has(.menu[open]) { overflow: hidden; }
   }
   .hero-mark { margin: auto 0; }
   .hero-foot { flex-direction: column; align-items: flex-start; }
-  .hero h1 { font-size: 34px; line-height: 1.1; text-wrap: balance; }
+  .hero h1 { font-size: 34px; line-height: 1.1; }
 
   .area h2, .research h1, .lost-body h1 { font-size: 64px; line-height: 1; }
   .area .question, .research .lead { font-size: 22px; }
   .methods h2 { font-size: 112px; }
-  .statement p, .projects p, .methods .narrow, .lost-body .narrow { font-size: 16px; line-height: 1.5; letter-spacing: normal; }
+  .statement p, .projects p, .methods .narrow, .lost-body .narrow { font-size: 16px; line-height: 1.5; }
 
   .methods { align-items: flex-start; text-align: left; }
   .methods .caption { font-size: 15px; line-height: 1.4; }
@@ -546,7 +550,6 @@ html:has(.menu[open]) { overflow: hidden; }
   .lost-body .narrow, .lost-body .return { margin-top: 6pt; }
 
   .ledger, .ledger * { font-size: 9.5pt !important; }
-  .ledger { font-variant-numeric: tabular-nums; }
   thead { display: table-header-group; }
   tr { break-inside: avoid; }
   /* Narrow paper can match the phone query, which turns rows into blocks and hides the header; tables stay tables on paper. */
