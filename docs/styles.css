@@ -4,6 +4,8 @@
   --paper: #F3F2EE;
   --rule: rgba(20, 24, 33, 0.3);
   --gutter: 40px;
+  /* Height of the fixed bar's content row; pages reserve it so nothing moves under the bar. */
+  --bar: 28px;
   --ease: cubic-bezier(0.2, 0, 0, 1);
 }
 
@@ -58,6 +60,12 @@ img { display: block; }
 }
 
 .topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  padding: 28px var(--gutter) 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -70,7 +78,36 @@ img { display: block; }
 .brand .mark { width: 28px; height: 28px; }
 /* Height puts the cap height at 20px; the SVG pads the cap band equally top and bottom, so centring aligns it with the mark. */
 .wordmark { display: block; width: auto; height: 20.89px; }
-.topbar nav { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 8px 28px; line-height: 18px; }
+/* Each layer blurs harder and fades out sooner, so the blur grows toward the top with no edge where it ends. */
+.topbar .blur {
+  position: absolute;
+  inset: 0 0 -56px 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.topbar .blur:nth-of-type(1) {
+  -webkit-backdrop-filter: blur(1px); backdrop-filter: blur(1px);
+  -webkit-mask: linear-gradient(#000 55%, transparent 100%); mask: linear-gradient(#000 55%, transparent 100%);
+}
+.topbar .blur:nth-of-type(2) {
+  -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+  -webkit-mask: linear-gradient(#000 45%, transparent 85%); mask: linear-gradient(#000 45%, transparent 85%);
+}
+.topbar .blur:nth-of-type(3) {
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+  -webkit-mask: linear-gradient(#000 35%, transparent 72%); mask: linear-gradient(#000 35%, transparent 72%);
+}
+.topbar .blur:nth-of-type(4) {
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  -webkit-mask: linear-gradient(#000 25%, transparent 60%); mask: linear-gradient(#000 25%, transparent 60%);
+}
+.topbar .blur:nth-of-type(5) {
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  -webkit-mask: linear-gradient(#000, transparent 48%); mask: linear-gradient(#000, transparent 48%);
+}
+/* Holds the fixed bar's place in the hero's space-between column. */
+.hero::before { content: ""; flex: none; height: var(--bar); }
 .topbar nav [aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
 
 .hero-mark { position: relative; display: flex; justify-content: center; }
@@ -233,11 +270,10 @@ img { display: block; }
   white-space: nowrap;
 }
 
-.top-strip { height: 10px; }
-/* Matches the homepage top bar's position (28px from the top, gutter from the edge), so it holds still across the page transition. */
-.page-top { padding: 18px var(--gutter) 28px; }
+/* Sits above the bar's blur, which would otherwise smear this thin strip at the top of the page. */
+.top-strip { position: relative; z-index: 6; height: 10px; }
 
-.research { padding-bottom: 40px; }
+.research { padding-top: calc(46px + var(--bar)); padding-bottom: 40px; }
 .research h1 {
   margin: 110px 0 18px;
   font-size: clamp(44px, 6vw, 88px);
@@ -285,6 +321,11 @@ img { display: block; }
   .rows { font-size: 16px; }
 }
 
+@media (max-width: 720px) {
+  :root { --bar: 62px; }
+  .topbar nav { flex-basis: 100%; }
+}
+
 @media (max-width: 640px) {
   :root { --gutter: 16px; }
   .hero { min-height: 100svh; }
@@ -302,7 +343,7 @@ img { display: block; }
   .lost-body .pin { margin-top: 72px; }
 }
 
-.lost-top { padding: 28px var(--gutter) 0; }
+.lost { padding-top: calc(28px + var(--bar)); }
 .lost-strip { padding-top: 56px; }
 .lost-body {
   padding-top: 90px;
