@@ -66,7 +66,9 @@ img { display: block; }
 }
 .topbar a { text-decoration: none; }
 .brand { display: flex; align-items: center; gap: 10px; }
-.brand img { width: 28px; height: 28px; }
+.brand .mark { width: 28px; height: 28px; }
+/* Height puts the cap height at 20px; the SVG pads the cap band equally top and bottom, so centring aligns it with the mark. */
+.wordmark { display: block; width: auto; height: 20.89px; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .topbar nav [aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
 
@@ -204,8 +206,8 @@ img { display: block; }
   line-height: 1.4;
   align-self: flex-end;
 }
-.colophon img { width: 56px; height: 56px; }
-.colophon .name { font-weight: 500; }
+.colophon .mark { width: 56px; height: 56px; }
+.colophon .wordmark { align-self: flex-start; }
 .closing { height: 14px; }
 
 .visually-hidden {
