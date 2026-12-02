@@ -192,6 +192,11 @@ html:has(.menu[open]) { overflow: hidden; }
   letter-spacing: -0.03em;
 }
 .corner { font-size: 15px; line-height: 1.4; }
+/* On wide screens each sentence starts its own line; balancing would break the first one mid-sentence. */
+@media (min-width: 601px) {
+  .hero h1 { text-wrap: wrap; }
+  .hero h1 > span { display: block; }
+}
 
 .slice { padding: 56px 0 64px; }
 .s-statement { padding-bottom: 120px; }
