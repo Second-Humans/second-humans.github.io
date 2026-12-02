@@ -298,7 +298,37 @@ img { display: block; }
   .about { padding-top: 64px; }
   .about .wrap { padding-bottom: 80px; }
   .about .lede { flex-basis: 100%; }
+  .lost-body { padding-top: 64px; }
+  .lost-body .pin { margin-top: 72px; }
 }
+
+.lost-top { padding: 28px var(--gutter) 0; }
+.lost-strip { padding-top: 56px; }
+.lost-body {
+  padding-top: 90px;
+  padding-bottom: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.lost-mark { width: min(560px, 78vw); height: auto; margin-bottom: 40px; }
+.lost-body .kicker { margin-bottom: 14px; font-size: 18px; }
+.lost-body h1 {
+  font-size: clamp(44px, 6vw, 88px);
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+.lost-body .narrow {
+  max-width: 760px;
+  margin-top: 32px;
+  font-size: clamp(24px, 2.6vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.lost-body .return { margin-top: 36px; font-size: 18px; }
+.lost-body .pin { align-self: stretch; margin-top: 120px; }
+.lost-foot .wrap { justify-content: flex-end; }
 
 .motion .bracket { transition: left 900ms var(--ease), width 900ms var(--ease); }
 .bracket.is-armed { left: 0 !important; width: 100% !important; }
