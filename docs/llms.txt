@@ -1,0 +1,30 @@
+# Second Humans
+
+> An independent research lab on intelligence that acts in our place. San José, est. 2026.
+
+An agent is a second human: it stands where a person stood. Second Humans studies what that intelligence can become, and who it answers to. The lab is the research home of its founder, Atishay Pahadiya, and publishes its work as open code and dated reports.
+
+## Research areas
+
+- [Monitor](https://second-humans.github.io): what an agent does once it acts — read from the record, not asserted.
+- [Methods](https://atishaypahadiya.github.io/neptune-fork/): fix a method against a problem with a known answer, then use it.
+- [Design](https://second-humans.github.io): what an agent should do in a person's place.
+
+## Projects
+
+- [neptune-fork](https://atishaypahadiya.github.io/neptune-fork/): Report SH-001. Le Verrier's 1846 prediction of Neptune, refit from his 279 Uranus observations with a hand-written orbit integrator and Bayesian inference. Median fit 0.06° from Neptune's true position as seen from Earth on 23 September 1846. Cite by DOI 10.5281/zenodo.24121059.
+- [HundredLives](https://atishaypahadiya.github.io/HundredLives/): one LLM persona lives the same simulated year eighty times, with a referee model and seeded dice; the record shows what it chose.
+- [Trimates](https://atishaypahadiya.github.io/Trimates/): three verifiers for a web app — Itten reads the design system and reports what fails, Kerckhoffs finds what the code left open, Erlang reads the service's source and reports where it will fail under load.
+- [Personalities](https://atishaypahadiya.github.io/Personalities/): a Delphi-method council of reviewers on a local model — readers write alone, read each other blind, and a chair maps where they agree and split.
+- [Second Read](https://atishaypahadiya.github.io/SecondRead/): skips scripted YouTube sponsor reads from the caption track, on a local model.
+- [Grosher](https://grosher.pages.dev/): grocery navigation — the shortest walk through a store, re-solved at every shelf, with exact Held–Karp routing.
+- [Mayshay](https://github.com/atishaypahadiya/mayshay): an educational browser engine written from scratch — hand-rolled HTML and CSS parsing, layout and paint — plus a data analysis of real-world web structure built on the metrics it emits.
+
+## People
+
+- [Atishay Pahadiya](https://second-humans.github.io): founder of Second Humans; B.S. Data Science at San José State University. GitHub [atishaypahadiya](https://github.com/atishaypahadiya), LinkedIn [in/atishaypahadiya](https://www.linkedin.com/in/atishaypahadiya), X [@_atishay_](https://x.com/_atishay_), ORCID [0009-0004-1264-1662](https://orcid.org/0009-0004-1264-1662), Wikidata [Q142609390](https://www.wikidata.org/wiki/Q142609390).
+
+## Links
+
+- [Second Humans on GitHub](https://github.com/Second-Humans)
+- [Atishay Pahadiya on GitHub](https://github.com/atishaypahadiya)
