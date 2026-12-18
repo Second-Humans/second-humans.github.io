@@ -22,7 +22,7 @@ An agent is a second human: it stands where a person stood. Second Humans studie
 
 ## People
 
-- [Atishay Pahadiya](https://second-humans.github.io): founder of Second Humans; B.S. Data Science at San José State University. GitHub [atishaypahadiya](https://github.com/atishaypahadiya), LinkedIn [in/atishaypahadiya](https://www.linkedin.com/in/atishaypahadiya), X [@_atishay_](https://x.com/_atishay_), ORCID [0009-0004-1264-1662](https://orcid.org/0009-0004-1264-1662), Wikidata [Q142609390](https://www.wikidata.org/wiki/Q142609390).
+- [Atishay Pahadiya](https://second-humans.github.io): founder of Second Humans; B.S. Data Science at San José State University. GitHub [atishaypahadiya](https://github.com/atishaypahadiya), LinkedIn [in/atishaypahadiya](https://www.linkedin.com/in/atishaypahadiya), X [@_atishay_](https://x.com/_atishay_), ORCID [0009-0004-1264-1662](https://orcid.org/0009-0004-1264-1662), Wikidata [Q142609390](https://www.wikidata.org/wiki/Q142609390), OpenAlex [A5161290885](https://openalex.org/A5161290885).
 
 ## Links
 
