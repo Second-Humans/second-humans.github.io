@@ -30,7 +30,7 @@
   // iOS only autoplays when muted is present as an attribute, not just set as a property.
   video.setAttribute('muted', '');
   video.setAttribute('aria-hidden', 'true');
-  video.src = 'assets/sphere.mp4';
+  video.src = '/assets/sphere.mp4';
   video.addEventListener('playing', () => holder.classList.add('is-turning'), { once: true });
   holder.appendChild(video);
 

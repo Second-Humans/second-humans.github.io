@@ -1,12 +1,10 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Second Humans</title>
 <meta name="description" content="Second Humans is an independent research lab on intelligence that acts in our place: the AI that acts for us, and who it answers to.">
-<meta name="theme-color" content="#9EC17B">
+<meta name="theme-color" content="#000000">
 <meta name="google-site-verification" content="omYRXmAN8qlqK9SoJL4lRORMV947F1w-ZrYVZX168nY">
+<link rel="canonical" href="https://second-humans.github.io/">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -19,9 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Second Humans armillary mark on the spectrum, with the line: A second kind of us. An independent research lab on intelligence that acts in our place.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="styles.css">
-<script src="menu.js" defer></script>
-<script src="motion.js" defer></script>
+<link rel="preload" as="image" href="/assets/figure.webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,135 +64,127 @@
   ]
 }
 </script>
-</head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
+<style>
+*{margin:0;box-sizing:border-box}
+html{background:#000;color-scheme:dark}
+body{height:100svh;min-height:480px;overflow:hidden;position:relative;background:#000;color:#fff;font:16px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;--p:clamp(22px,3vw,40px)}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.word{position:absolute;top:calc(var(--p) + env(safe-area-inset-top,0px));left:var(--p);height:20px;width:auto}
+.foot{position:absolute;left:var(--p);right:var(--p);bottom:calc(var(--p) + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:24px}
+h1{font:inherit;font-size:clamp(17px,1.6vw,22px);letter-spacing:-.01em;display:grid;line-height:1.3}
+h1 span{grid-area:1/1;align-self:center;opacity:0;transition:opacity 1.8s linear}
+.contact{flex:none;color:#8f8f8f;text-decoration:none;font-size:15px;padding:12px;margin:-12px;opacity:0;transition:opacity 1.8s linear,color .3s}
+.contact:hover,.contact:focus-visible{color:#fff}
+.contact:focus-visible{outline:1px solid #fff;outline-offset:-4px}
+.s1 .a,.s1 .contact{opacity:1}.s2 .a{opacity:0}.s3 .b{opacity:1}
+@media (max-width:640px){.foot{flex-direction:column;align-items:flex-start;gap:20px}}
+@media (prefers-reduced-motion:reduce){h1 span,.contact{transition:none}h1 span{grid-area:auto;opacity:1}.contact{opacity:1}}
+</style>
+<noscript><style>h1 span{opacity:1;grid-area:auto}.contact{opacity:1}</style></noscript>
+</head><body>
+<canvas id="c" role="img" aria-label="A person standing inside a turning armillary sphere. She melts into light, and the sphere keeps turning, empty."></canvas>
+<img class="word" src="/assets/wordmark-white.svg" alt="Second Humans">
+<div class="foot"><h1><span class="a">An agent is a second human. </span><span class="b">It stands where a person stood.</span></h1>
+<a class="contact" href="mailto:atishaypahadiya3@gmail.com">Contact</a></div>
 
-<section class="hero" aria-label="Introduction">
-  <header class="topbar">
-    <span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span><span class="blur" aria-hidden="true"></span>
-    <a class="brand" href="#top"><img class="mark" src="assets/mark-ink.png" alt=""><img class="wordmark" src="assets/wordmark-ink.svg" width="187" height="21" alt="Second Humans"></a>
-    <nav aria-label="Main">
-      <a href="#monitor">Monitor</a>
-      <a href="#methods">Methods</a>
-      <a href="#design">Design</a>
-      <a href="research.html">Research</a>
-      <a href="#about">About</a>
-    </nav>
-    <button class="menu-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">Menu</button>
-    <dialog class="menu" id="menu" aria-label="Menu">
-      <button class="menu-close" type="button">Close</button>
-      <nav aria-label="Main">
-        <a href="#monitor">Monitor</a>
-        <a href="#methods">Methods</a>
-        <a href="#design">Design</a>
-        <a href="research.html">Research</a>
-        <a href="#about">About</a>
-      </nav>
-    </dialog>
-  </header>
-  <div class="hero-mark">
-    <img src="assets/mark-white.png" width="560" height="560" alt="An armillary sphere drawn in white lines with a human figure inside">
-  </div>
-  <div class="hero-foot">
-    <h1>A second kind of us.</h1>
-    <p class="corner">Independent research lab<br>San José. Est. 2026.</p>
-  </div>
-</section>
-
-<main id="main">
-
-<section class="slice s-statement" aria-labelledby="statement-title">
-  <div class="wrap">
-    <div class="strip" aria-hidden="true">
-      <div class="spec"></div>
-      <div class="bracket" style="left:54%;width:20%"></div>
-    </div>
-    <div class="strip-caption"><span>Statement</span></div>
-  </div>
-  <div class="statement">
-    <div class="line" aria-hidden="true"></div>
-    <div class="body">
-      <h2 id="statement-title">An agent is a second human.</h2>
-      <p>It stands where a person stood. Second Humans studies what that intelligence can become, and who it answers to.</p>
-    </div>
-  </div>
-</section>
-
-<section id="monitor" class="slice s-monitor" aria-labelledby="monitor-title">
-  <div class="wrap">
-    <div class="strip" aria-hidden="true">
-      <div class="spec"></div>
-      <div class="bracket" style="left:3%;width:19%"></div>
-    </div>
-    <div class="strip-caption"><span>Monitor</span></div>
-  </div>
-  <div class="wrap area">
-    <p class="kicker">Research area 01</p>
-    <h2 id="monitor-title">Monitor</h2>
-    <p class="question">What does an agent do once it acts?</p>
-    <ul class="projects">
-      <li><h3>HundredLives</h3><p>One agent lives the same year eighty times. The record shows what it chose.</p></li>
-      <li><h3>Itten</h3><p>An agent wrote the design system. Itten reads it and reports what fails.</p></li>
-      <li><h3>Kerckhoffs</h3><p>An agent wrote the code. Kerckhoffs finds what it left open.</p></li>
-      <li><h3>Erlang</h3><p>An agent built the service. Erlang reads its source and reports where it will fail under load.</p></li>
-    </ul>
-    <div class="pin" aria-hidden="true"><span>Monitor</span><span>//</span><span>Second Humans</span></div>
-  </div>
-</section>
-
-<section id="methods" class="slice s-methods" aria-labelledby="methods-title">
-  <div class="wrap">
-    <div class="strip" aria-hidden="true">
-      <div class="spec"></div>
-      <div class="bracket" style="left:30%;width:22%"></div>
-    </div>
-    <div class="strip-caption"><span>Methods</span></div>
-  </div>
-  <div class="wrap methods">
-    <p class="kicker">Research area 02. Report SH-001. Released November 2026.</p>
-    <h2 id="methods-title">0.06<span class="deg">°</span></h2>
-    <p class="caption">Gap between the fit's median and Neptune's true position, seen from Earth, 23 September 1846. The 68% interval is 4.2° wide.</p>
-    <p class="narrow">In 1846 Le Verrier predicted a planet from the motion of another.</p>
-    <p class="narrow">The lab fixed its method first, ran his problem again, and Neptune was there.</p>
-    <p class="cite"><a href="https://atishaypahadiya.github.io/neptune-fork/">Read the report.</a> <a href="https://doi.org/10.5281/zenodo.24121059">Cite it by DOI.</a></p>
-    <div class="pin" aria-hidden="true"><span>Methods</span><span>//</span><span>neptune-fork</span></div>
-  </div>
-</section>
-
-<section id="design" class="slice s-design" aria-labelledby="design-title">
-  <div class="wrap">
-    <div class="strip" aria-hidden="true">
-      <div class="spec"></div>
-      <div class="bracket" style="left:74%;width:19%"></div>
-    </div>
-    <div class="strip-caption"><span>Design</span></div>
-  </div>
-  <div class="wrap area">
-    <p class="kicker">Research area 03</p>
-    <h2 id="design-title">Design</h2>
-    <p class="question">What should an agent do in a person's place?</p>
-    <ul class="projects">
-      <li><h3>Compound</h3><p>A system that plans a human life. It is tested on one, first.</p></li>
-    </ul>
-    <div class="pin" aria-hidden="true"><span>Design</span><span>//</span><span>Second Humans</span></div>
-  </div>
-</section>
-
-<section id="about" class="about" aria-labelledby="about-title">
-  <h2 id="about-title" class="visually-hidden">About</h2>
-  <div class="wrap">
-    <p class="lede">Second Humans is an independent research lab on intelligence that acts in our place, founded in 2026 by Atishay Pahadiya in San José. An agent that acts in your place should answer to you, not to whoever owns it.</p>
-    <footer class="colophon">
-      <img class="mark" src="assets/mark-ink.png" alt="">
-      <img class="wordmark" src="assets/wordmark-ink.svg" width="187" height="21" alt="Second Humans">
-      <span>San José. Est. 2026.</span>
-      <a href="https://github.com/Second-Humans">GitHub</a>
-    </footer>
-  </div>
-  <div class="spec closing" aria-hidden="true"></div>
-</section>
-
-</main>
-</body>
-</html>
+<script>
+(() => {
+const cv=document.getElementById('c'),B=document.body,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const g=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});
+if(!g){B.classList.add('s1');return}
+const LEAVE=8,SPIN=7.5; // seconds until she goes, and how long the sphere's faster turn lasts
+const sh=(t,s)=>{const o=g.createShader(t);g.shaderSource(o,'#version 300 es\nprecision highp float;\n'+s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(o));return o};
+const prog=(v,f)=>{const p=g.createProgram();g.attachShader(p,sh(g.VERTEX_SHADER,v));g.attachShader(p,sh(g.FRAGMENT_SHADER,f));g.linkProgram(p);const c={};return{p,u:n=>c[n]??=g.getUniformLocation(p,n)}};
+// Every line is a run of round-ended strokes joined with a MAX blend, so there are no seams and no stair steps.
+const LINE=prog(`
+layout(location=0) in vec2 q; layout(location=1) in vec4 k; layout(location=2) in vec4 m;
+uniform vec2 res,mid; uniform float R,px,draw,front; uniform mat3 view,spin,disc;
+out vec2 P; flat out vec2 A,Bb; out float I; flat out float w;
+vec3 at(float f){ vec3 v; float a=f*6.28318530718;
+  if(k.z<.5) v=vec3(k.y*sin(a),k.y*cos(a),m.x);
+  else if(k.z<1.5) v=vec3(k.y*sin(a),k.y*cos(a),0.)*mat3(1.);
+  else v=vec3(sin(k.y),cos(k.y),0.)*m.x*(f*2.-1.);
+  if(k.w>1.5) v=disc*v.xzy; else if(k.w>.5) v=spin*v;
+  return view*v; }
+void main(){ float n=k.x; vec3 a=at(n),b=at(n+m.y);
+  vec2 s=mid+a.xy*R,e=mid+b.xy*R; vec2 d=e-s; float l=length(d); d=l>1e-4?d/l:vec2(1,0);
+  float pad=px*5.; vec2 c=mix(s-d*pad,e+d*pad,q.x)+vec2(-d.y,d.x)*pad*(q.y*2.-1.);
+  P=c;A=s;Bb=e; float z=(a.z+b.z)*.5;
+  float r=k.z>1.5?abs(n*2.-1.):n;
+  I=m.z*mix(.42,1.,smoothstep(-.9,.9,z))*smoothstep(0.,.22,draw*1.24-r);
+  if(front>.5) I*=smoothstep(.0,.16,z);
+  w=m.w; gl_Position=vec4(c/res*2.-1.,0,1); }`,`
+in vec2 P; flat in vec2 A,Bb; in float I; flat in float w; uniform float px,level; out vec4 o;
+void main(){ vec2 pa=P-A,ba=Bb-A; float h=clamp(dot(pa,ba)/max(dot(ba,ba),1e-6),0.,1.); float d=length(pa-ba*h);
+  float c=1.-smoothstep(w*px*.5-.65,w*px*.5+.65,d); float gl=exp(-d*d/(px*px*3.2))*.16;
+  o=vec4(vec3(max(c,gl)*I*level),1.); }`);
+// She is one clean texture. To go, she is pulled along a slow, smooth current and thins into light.
+const FIG=prog(`layout(location=0) in vec2 q; uniform vec2 res,o,s; out vec2 uv;
+void main(){ uv=vec2(q.x,1.-q.y)*2.2-.6; gl_Position=vec4((o+s*vec2(uv.x,-uv.y))/res*2.-1.,0,1); }`,`
+in vec2 uv; uniform sampler2D T; uniform float go,seen,t; out vec4 o;
+float h(vec2 p){ p=fract(p*vec2(.1031,.1130)); p+=dot(p,p.yx+33.33); return fract((p.x+p.y)*p.x*7.13); }
+float n(vec2 p){ vec2 i=floor(p),f=p-i; f=f*f*f*(f*(f*6.-15.)+10.); return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
+float psi(vec2 p){ return n(p)+.45*n(p*2.03+7.1); }
+vec2 curl(vec2 p){ const float e=.04; return vec2(psi(p+vec2(0,e))-psi(p-vec2(0,e)),psi(p-vec2(e,0))-psi(p+vec2(e,0)))/(2.*e); }
+vec2 tx(vec2 p,float l){ vec2 e=smoothstep(vec2(0),vec2(.02),p)*smoothstep(vec2(0),vec2(.02),1.-p); return textureLod(T,p,l).rg*e.x*e.y; }
+float jit(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
+void main(){
+  float lp=clamp(go*1.75-(uv.y>1.?0.:1.-clamp(uv.y,0.,1.))*.75,0.,1.); lp=lp*lp*(3.-2.*lp);
+  if(lp<=0.0001){ vec2 v=tx(uv,seen<1.?(1.-seen)*5.:0.)*smoothstep(0.,1.,seen); o=vec4(vec3(v.x),v.y); }
+  else{
+    float amt=lp*lp*.62; vec2 p=uv; float j=jit(gl_FragCoord.xy); float L=0.,M=0.,W=0.; const int N=28;
+    vec2 sq=vec2(1.,1.75);
+    for(int i=0;i<N;i++){ float f=(float(i)+j)/float(N); 
+      vec2 c=curl(p*sq*2.1+vec2(0,t*.05)); vec2 vel=vec2(c.x*.34,c.y*.2-.62);
+      p-=vel/sq*vec2(1.,1.)*amt/float(N)*1.5;
+      float wt=1.-.55*f; vec2 v=tx(p,lp*5.2*f); L+=v.x*wt; M+=v.y*wt; W+=wt; }
+    L/=W; M/=W; float fade=1.-smoothstep(.35,1.,lp);
+    float crisp=1.-smoothstep(0.,.22,lp); vec2 v=tx(uv,0.);
+    float light=mix(L*(1.+2.2*lp)*fade,v.x,crisp); float body=mix(M*fade*(1.-smoothstep(.1,.6,lp)),v.y,crisp);
+    o=vec4(vec3(light)+(j-.5)/255.,body); }
+}`);
+// the front of the level ring is solid, so it passes in front of her
+const BAND=prog(`uniform vec2 res,mid; uniform float R; uniform mat3 view,disc; out float a;
+void main(){ float i=float(gl_VertexID/2)/96.*6.28318530718; vec3 v=view*(disc*vec3(.972*sin(i),(gl_VertexID%2)==0?.003:-.046,.972*cos(i))); a=smoothstep(0.,.2,v.z); gl_Position=vec4((mid+v.xy*R)/res*2.-1.,0,1); }`,`in float a; out vec4 o; void main(){ o=vec4(0,0,0,a); }`),empty=g.createVertexArray();
+const data=[],ring=(r,tag,off,lv,w,N=220)=>{for(let i=0;i<N;i++)data.push(i/N,r,0,tag,off,1/N,lv,w)},bar=(a,len,tag,lv,w,N=40)=>{for(let i=0;i<N;i++)data.push(i/N,a,2,tag,len,1/N,lv,w)};
+const q=Math.PI/4;
+ring(1,0,0,1,1.5);ring(.972,0,0,.8,1.1);
+ring(.972,2,.003,1,1.5);ring(.972,2,-.046,.85,1.2);ring(.925,2,.003,.6,1);
+ring(.958,1,.013,1,1.5);ring(.958,1,-.013,.75,1.1);ring(.92,1,0,.6,1);
+bar(0,.972,0,.5,1);bar(q,.972,0,.42,1);bar(-q,.972,0,.42,1);bar(q,.92,1,.42,1);bar(-q,.92,1,.42,1);bar(0,.925,2,.42,1);bar(2*q,.925,2,.42,1);
+const COUNT=data.length/8,va=g.createVertexArray();g.bindVertexArray(va);
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([0,0,1,0,0,1,1,1]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array(data),g.STATIC_DRAW);
+for(const[l,o]of[[1,0],[2,16]]){g.enableVertexAttribArray(l);g.vertexAttribPointer(l,4,g.FLOAT,false,32,o);g.vertexAttribDivisor(l,1)}
+let ready=false;const im=new Image();im.onload=()=>{const T=g.createTexture();g.bindTexture(g.TEXTURE_2D,T);g.texImage2D(g.TEXTURE_2D,0,g.RGBA8,g.RGBA,g.UNSIGNED_BYTE,im);g.generateMipmap(g.TEXTURE_2D);
+  g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE);ready=true;if(still)frame(0)};im.src='/assets/figure.webp';
+let Q=1,slow=0,seen=0,D=1,W=0,H=0,R=1,cx=0,cy=0;
+const size=()=>{D=Math.min(devicePixelRatio||1,3)*Q;const w=cv.clientWidth,h=cv.clientHeight,m=w<=640;W=cv.width=Math.round(w*D);H=cv.height=Math.round(h*D);R=Math.min(w*(m?.41:.36),h*(m?.3:.335))*D;cx=W/2;cy=H-H*(m?.44:.475)};
+size();addEventListener('resize',()=>{size();if(still)frame(0)});
+let tx=0,ty=0,mx=0,my=0,vx=0,vy=0;
+if(matchMedia('(hover:hover)').matches){addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});document.addEventListener('pointerleave',()=>tx=ty=0)}
+const e5=x=>{x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10)},C=Math.cos,Z=Math.sin;
+const rx=a=>[1,0,0,0,C(a),Z(a),0,-Z(a),C(a)],ry=a=>[C(a),0,-Z(a),0,1,0,Z(a),0,C(a)],rz=a=>[C(a),Z(a),0,-Z(a),C(a),0,0,0,1];
+const mul=(a,b)=>{const o=[];for(let c=0;c<3;c++)for(let r=0;r<3;r++)o.push(a[r]*b[c*3]+a[3+r]*b[c*3+1]+a[6+r]*b[c*3+2]);return o};
+let M,t=still?6:0,last=0;
+function lines(front,level,th,sw,draw){const p=LINE;g.useProgram(p.p);g.uniform2f(p.u('res'),W,H);g.uniform2f(p.u('mid'),cx,cy);g.uniform1f(p.u('R'),R);g.uniform1f(p.u('px'),Math.max(D,R/300));g.uniform1f(p.u('draw'),draw);g.uniform1f(p.u('front'),front);g.uniform1f(p.u('level'),level);
+  M=[mul(rx(.136+my*.13),ry(mx*.34)),mul(rz(-sw),mul(rx(sw*.6),ry(th*.6)))];g.uniformMatrix3fv(p.u('view'),false,M[0]);g.uniformMatrix3fv(p.u('spin'),false,mul(rz(sw*.5),ry(th)));g.uniformMatrix3fv(p.u('disc'),false,M[1]);
+  g.blendEquation(g.MAX);g.blendFunc(g.ONE,g.ONE);g.drawArraysInstanced(g.TRIANGLE_STRIP,0,4,COUNT)}
+function frame(now){
+  const dt=Math.min(.1,Math.max(0,(now-last)/1000));last=now;if(!still)t+=dt;
+  if(++seen>20&&Q>.5){slow+=dt>.045?1:-.5;slow=Math.max(0,slow);if(slow>25){Q*=.75;slow=0;size()}} // a slow GPU gets fewer pixels, never fewer frames
+  const st=Math.min(dt,.033);vx+=((tx-mx)*14-vx*7.5)*st;vy+=((ty-my)*14-vy*7.5)*st;mx+=vx*st;my+=vy*st;
+  if(!still){B.classList.toggle('s1',t>3.2);B.classList.toggle('s2',t>LEAVE+.5);B.classList.toggle('s3',t>LEAVE+4.6)}
+  const s=e5((t-LEAVE+.8)/SPIN),th=1.25-t*.11-s*Math.PI*2,sw=Z(Math.PI*s)*Z(Math.PI*s)*.42,level=1-.42*e5((t-LEAVE)/6.5);
+  g.viewport(0,0,W,H);g.disable(g.BLEND);g.clearColor(0,0,0,1);g.clear(g.COLOR_BUFFER_BIT);g.enable(g.BLEND);g.bindVertexArray(va);
+  const draw=still?1:e5(t/3.4);lines(0,level,th,sw,draw);
+  const go=(t-LEAVE)/4.8;
+  if(ready&&t>1.6&&go<1){const p=FIG,u=R/205*500/1120,w=366*u,h=586*u;g.useProgram(p.p);g.uniform2f(p.u('res'),W,H);
+    g.uniform2f(p.u('o'),cx+(169.1964-250)*R/205,cy-(111.1607-244.5)*R/205);g.uniform2f(p.u('s'),w,h);g.uniform1f(p.u('go'),Math.max(0,go));g.uniform1f(p.u('seen'),still?1:e5((t-1.6)/2.2));g.uniform1f(p.u('t'),t);
+    g.blendEquation(g.FUNC_ADD);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);g.drawArrays(g.TRIANGLE_STRIP,0,4);
+    const b=BAND;g.useProgram(b.p);g.uniform2f(b.u('res'),W,H);g.uniform2f(b.u('mid'),cx,cy);g.uniform1f(b.u('R'),R);g.uniformMatrix3fv(b.u('view'),false,M[0]);g.uniformMatrix3fv(b.u('disc'),false,M[1]);g.bindVertexArray(empty);g.drawArrays(g.TRIANGLE_STRIP,0,194);g.bindVertexArray(va);
+    lines(1,level,th,sw,draw)}
+  if(!still)requestAnimationFrame(frame)}
+if(still)frame(0);else requestAnimationFrame(n=>{last=n;frame(n)});
+})();
+</script></body></html>
